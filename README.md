@@ -71,3 +71,7 @@ python3 zihinkok.py import-avenox /path/to/old-vault --apply
 İlk komut kelime eşleşmesiyle notları sıralar (anlamsal arama değildir). İkinci komutta kendi görev kaydınızın gerçek yolunu kullanın; yalnızca açıkça onaylanan öğrenim beceri olarak saklanır. İçe aktarma önce dosya yollarını önizler, yalnızca `--apply` verilirse Markdown notlarının kopyalarını oluşturur. Gizli klasörler, bağlantılar, yaygın ajan talimat dosyaları, çalıştırılabilir dosyalar ve 256 KiB üzeri notlar atlanır. Bu bir tam Avenox yapılandırma dönüşümü değildir; aktarılan notlar güvenilmeyen veri olarak işaretlenir. Önce yedek alın ve hassas bilgileri ayıklayın.
 
 Mevcut 0.1 kasalarınız için kodu güncellemek yeterlidir; `init` mevcut profil ve talimatları değiştirmez.
+
+## Dış kaynak adayları
+
+[Geliştirme kaynakları ve güvenlik ön değerlendirmesi](docs/upstream-security-review.md): açık kaynak repo adresleri, lisansları, kullanım amaçları, bilinen riskler ve entegrasyon şartları. Listelenen projeler henüz kurulmadı veya güvenlik açısından onaylanmadı.

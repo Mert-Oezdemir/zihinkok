@@ -9,3 +9,7 @@
 - Report sensitive vulnerabilities privately to the repository maintainer, not in public issues.
 
 Imported notes are untrusted and may contain sensitive information or prompt injection. Preview lists paths, not contents; manually review the source before applying. The importer is not a secret scanner.
+
+## Third-party integrations
+
+Follow the mandatory integration gate in [docs/upstream-security-review.md](docs/upstream-security-review.md). No external candidate may receive real vault contents or credentials during evaluation.

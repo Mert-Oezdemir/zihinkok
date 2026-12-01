@@ -21,3 +21,7 @@
 - [ ] Desktop interface
 
 Roadmap items are proposals, not implemented functionality.
+
+## Upstream research
+
+See [external candidates and security screening](docs/upstream-security-review.md). All third-party integrations must pass the documented security and licensing gate before adoption; listing is not approval.

@@ -28,3 +28,7 @@ python3 zihinkok.py import-avenox /path/to/old-vault --apply
 ```
 
 Use an actual receipt path. Context uses lexical ranking, not semantic search. Import defaults to a preview, copies Markdown only on explicit approval, skips hidden paths, symlinks, common agent instruction files and notes over 256 KiB, and marks imported text as untrusted reference data. It is not a full Avenox configuration migration. Review sensitive content before import. Existing vaults remain compatible.
+
+## Upstream candidates
+
+See the [repository and security screening register (Turkish)](docs/upstream-security-review.md) for project links, licensing, risks and mandatory integration checks. No candidate is installed or security-approved.
