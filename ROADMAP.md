@@ -7,10 +7,11 @@
 - [x] Upstream attribution and original Core template
 - [ ] Cross-platform integration verification
 
-## 0.2 — Planned
-- [ ] Structured memory metadata and relevance scoring
-- [ ] User-approved promotion of task receipts into skills
-- [ ] Avenox vault import with preview and explicit confirmation
+## 0.2 — Context and reviewed learning
+- [x] Lexical relevance scoring
+- [ ] Structured memory metadata
+- [x] User-approved promotion of task receipts into skills
+- [x] Avenox Markdown note import with preview and explicit confirmation
 - [ ] Optional agent-specific hooks, with opt-in and tests
 
 ## Later

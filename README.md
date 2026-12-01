@@ -6,7 +6,7 @@ Modelden bağımsız, Markdown tabanlı kişisel yapay zekâ hafızası. ZihinK�
 
 [English](README.en.md) · [Mimari](docs/architecture.md) · [Güvenlik](SECURITY.md) · [Yol haritası](ROADMAP.md)
 
-## Başlangıç sürümü (0.1.0)
+## Sürüm 0.2.0
 
 - Python 3.10+ ile bağımlılıksız komut satırı aracı.
 - Markdown kasa oluşturma, not ekleme, metin arama ve görev kaydı.
@@ -58,3 +58,16 @@ ZihinKök kodu: [MIT](LICENSE).
 ```sh
 python3 -m unittest discover -s tests -v
 ```
+
+## 0.2: Bağlam, onaylı öğrenme ve içe aktarma
+
+```sh
+python3 zihinkok.py context "proje kararları" --limit 5
+python3 zihinkok.py promote receipts/ornek.md "Ders" "Doğrulanmış öğrenim" --approve
+python3 zihinkok.py import-avenox /path/to/old-vault
+python3 zihinkok.py import-avenox /path/to/old-vault --apply
+```
+
+İlk komut kelime eşleşmesiyle notları sıralar (anlamsal arama değildir). İkinci komutta kendi görev kaydınızın gerçek yolunu kullanın; yalnızca açıkça onaylanan öğrenim beceri olarak saklanır. İçe aktarma önce dosya yollarını önizler, yalnızca `--apply` verilirse Markdown notlarının kopyalarını oluşturur. Gizli klasörler, bağlantılar, yaygın ajan talimat dosyaları, çalıştırılabilir dosyalar ve 256 KiB üzeri notlar atlanır. Bu bir tam Avenox yapılandırma dönüşümü değildir; aktarılan notlar güvenilmeyen veri olarak işaretlenir. Önce yedek alın ve hassas bilgileri ayıklayın.
+
+Mevcut 0.1 kasalarınız için kodu güncellemek yeterlidir; `init` mevcut profil ve talimatları değiştirmez.
